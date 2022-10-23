@@ -1,5 +1,5 @@
 # Abstract
-Actor Interaction Plugin is an advanced tool created for Game Developers. _AIntP _is Components based system based on abstracted Interfaces. This plugin should make interaction actions easy to set up and provide solid flexibility and scalability while maintaining everything easy to use.
+Actor Interaction Plugin (_AIntP_) is an advanced tool created for Game Developers. _AIntP_ is Components based system based on abstracted Interfaces. This plugin should make interaction actions easy to set up and provide solid flexibility and scalability while maintaining everything easy to use.
 This plugin (AIntP) was created to make your life easier. _AIntP_ is inspired by popular games like PUBG, Warzone, Witcher 3 and more.
 _AIntP_ implements most common interaction situations, such as looking at items, on-demand activation or simply being close enough. _AIntP_ should cover most of your desires and those without fulfilment might be added during _AIntP_ long-term support.
 
