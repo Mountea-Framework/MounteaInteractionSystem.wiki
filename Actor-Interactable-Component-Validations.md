@@ -14,6 +14,12 @@ DefaultInteractableState is validated by this logic:
 `if DefaultInteractableState == Active 
 then DefaultInteractableState = Awake`
 
+`else if DefaultInteractableState == Cooldown
+then DefaultInteractableState = Awake`
+
+`else if DefaultInteractableState == Completed
+then DefaultInteractableState = Awake`
+
 # In Game Validations:
 ## State Machine
 ![](https://cdn.discordapp.com/attachments/566991642784170004/1033666661552767066/StateMachine_Interactable.png)
