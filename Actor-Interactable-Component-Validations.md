@@ -22,4 +22,4 @@ then DefaultInteractableState = Awake`
 
 # In Game Validations:
 ## State Machine
-![](https://cdn.discordapp.com/attachments/566991642784170004/1033666661552767066/StateMachine_Interactable.png)
+![](https://cdn.discordapp.com/attachments/1033775329761832981/1033775499165569075/StateMachine_Interactable.png)
