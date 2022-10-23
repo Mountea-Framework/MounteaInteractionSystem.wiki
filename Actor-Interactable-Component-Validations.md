@@ -15,4 +15,5 @@ DefaultInteractableState is validated by this logic:
 then DefaultInteractableState = Awake`
 
 # In Game Validations:
-- TBA
+## State Machine
+![](https://cdn.discordapp.com/attachments/566991642784170004/1033666661552767066/StateMachine_Interactable.png)
