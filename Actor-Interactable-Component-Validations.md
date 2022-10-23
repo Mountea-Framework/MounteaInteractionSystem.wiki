@@ -3,10 +3,10 @@
 LifecycleCount is validated by this logic:
 
 `if LifecycleMode == Cycled
-LifecycleCount = Max(2, InputValue)`
+then LifecycleCount = Max(2, InputValue)`
 
 `if LifecycleMode == Once
-LifecycleCount = 1`
+then LifecycleCount = 1`
 
 # In Game Validations:
 - 1
