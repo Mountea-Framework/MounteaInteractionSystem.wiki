@@ -11,10 +11,15 @@ _AIntP_ is more a framework, that is important to keep in mind. _AIntP_ won’t 
 
 ## V1
 ### 1.0.0.0
+- released to Unreal Engine Marketplace
 
 ## V2
 ### 2.0.0.0
+- added Toggle Debug
+- removed BoxComponent
+- added Collision Shapes
 
 ### 2.1.0.0
+- fixed locked ToggleDebug
 
 ## V3
