@@ -28,4 +28,7 @@ then DefaultInteractableState = Awake`
 
 # In Game Validations:
 ## State Machine
+State Machine is a way to verify the State of the component. Some state paths cannot be traversed, and that is to avoid conflicts for validation.
+In the simple graph below you can see which State can be accessed from which.
+
 ![](https://cdn.discordapp.com/attachments/1033775329761832981/1033775499165569075/StateMachine_Interactable.png)
