@@ -8,6 +8,12 @@ then LifecycleCount = Max(2, InputValue)`
 `if LifecycleMode == Once
 then LifecycleCount = 1`
 
+## CooldownPeriod
+CooldownPeriod is validated by this logic:
+
+`if LifecycleMode == Cycled
+then LifecycleCount = Max(0.1, InputValue)`
+
 ## DefaultInteractableState
 DefaultInteractableState is validated by this logic:
 
