@@ -6,3 +6,11 @@ _AIntP_ is inspired by popular games like PUBG, Warzone, Witcher 3 and more.
 _AIntP_ implements most common interaction situations, such as looking at items, on-demand activation or simply being close enough. _AIntP_ should cover most of your desires and those without fulfilment might be added during _AIntP_ long-term support.
 
 _AIntP_ is more a framework, that is important to keep in mind. _AIntP_ won’t pick up the item from the ground, it won’t revive your friend or any other action. It is a framework that allows you to work with predefined events. _AIntP_ will inform you that you see an Actor with Interactable Component. And what you do when this event is called is just up to your imagination!
+
+# Changelog
+
+## V1
+
+## V2
+
+## V3
