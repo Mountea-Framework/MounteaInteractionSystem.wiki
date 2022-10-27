@@ -31,7 +31,7 @@ then DefaultInteractableState = Awake`
 State Machine is a way to verify the State of the component. Some state paths cannot be traversed, and that is to avoid conflicts for validation.
 In the simple graph below you can see which State can be accessed from which.
 
-![](https://cdn.discordapp.com/attachments/1033775329761832981/1033775499165569075/StateMachine_Interactable.png)
+![](https://cdn.discordapp.com/attachments/566991642784170004/1035294063332704288/StateMachine_Interactable.png)
 
 ## CanInteract
 Can Interact is a function with determines whether this Component can Interact or not.
