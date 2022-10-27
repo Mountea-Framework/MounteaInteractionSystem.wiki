@@ -46,7 +46,7 @@ Default control is:
 
 ```
 if State == Awake 
-then return True
+then return Does Have Interactor?
 
 else return False
 ```
