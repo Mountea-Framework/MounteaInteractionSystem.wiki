@@ -44,5 +44,9 @@ Can Interact is a function with determines whether this Component can Interact o
 This function can be overridden in Blueprint to give game developers finer control over the validation flow.
 Default control is:
 
-`if State == Awake then return True
-else return False`
+```
+if State == Awake 
+then return True
+
+else return False
+```
