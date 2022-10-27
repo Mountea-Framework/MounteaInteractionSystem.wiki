@@ -2,29 +2,35 @@
 ## LifecycleCount
 LifecycleCount is validated by this logic:
 
-`if LifecycleMode == Cycled
-then LifecycleCount = Max(2, InputValue)`
+```
+if LifecycleMode == Cycled
+then LifecycleCount = Max(2, InputValue)
 
-`if LifecycleMode == Once
-then LifecycleCount = 1`
+if LifecycleMode == Once
+then LifecycleCount = 1
+```
 
 ## CooldownPeriod
 CooldownPeriod is validated by this logic:
 
-`if LifecycleMode == Cycled
-then LifecycleCount = Max(0.1, InputValue)`
+```
+if LifecycleMode == Cycled
+then LifecycleCount = Max(0.1, InputValue)
+```
 
 ## DefaultInteractableState
 DefaultInteractableState is validated by this logic:
 
-`if DefaultInteractableState == Active 
-then DefaultInteractableState = Awake`
+```
+if DefaultInteractableState == Active 
+then DefaultInteractableState = Awake
 
-`else if DefaultInteractableState == Cooldown
-then DefaultInteractableState = Awake`
+else if DefaultInteractableState == Cooldown
+then DefaultInteractableState = Awake
 
-`else if DefaultInteractableState == Completed
-then DefaultInteractableState = Awake`
+else if DefaultInteractableState == Completed
+then DefaultInteractableState = Awake
+```
 
 # In Game Validations:
 ## State Machine
