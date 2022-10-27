@@ -9,3 +9,4 @@
 * * * * [Validations](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Actor-Interactor-Component-Validations)
 * * * [Actor Interactable Component](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Actor-Interactable-Component)
 * * * * [Validations](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Actor-Interactable-Component-Validations)
+* * * * [Dependencies](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Interactable-Dependencies)
