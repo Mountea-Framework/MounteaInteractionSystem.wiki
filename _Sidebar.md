@@ -8,6 +8,7 @@
 * * * [Actor Interactor Component](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Actor-Interactor-Component)
 * * * * [Validations](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Actor-Interactor-Component-Validations)
 * * * * [Evaulation](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Interactor-Evaulation)
+* * * * [ProcessDependencies](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Process-Interactor-Dependencies)
 * * * [Actor Interactable Component](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Actor-Interactable-Component)
 * * * * [Validations](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Actor-Interactable-Component-Validations)
 * * * * [Dependencies](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Interactable-Dependencies)
