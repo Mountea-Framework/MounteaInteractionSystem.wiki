@@ -14,3 +14,4 @@
 * * * * [Validations](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Actor-Interactable-Component-Validations)
 * * * * [Dependencies](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Interactable-Dependencies)
 * * [Collision Setup](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/Collision-Setup)
+* * [General Settings](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/General-Settings)
