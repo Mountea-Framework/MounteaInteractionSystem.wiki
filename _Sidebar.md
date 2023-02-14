@@ -1,5 +1,6 @@
 # Table of Contents
 
+* [FAQ](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/FAQ)
 * [Home](https://github.com/Mountea-Framework/ActorInventoryPlugin/wiki/Home)
 * * [Roadmap](https://github.com/orgs/Mountea-Framework/projects/2)
 * * [Inventory Setup](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/How-to-Setup-Interaction)
