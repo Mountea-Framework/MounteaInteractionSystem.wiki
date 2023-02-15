@@ -87,8 +87,7 @@ And you have done it!
 
 ##### Project Settings
 If you want more user friendly approach, you can do it from the Engine interface. Go to `Edit`/`Project Settings`/`Collision`.
-![image](https://user-images.githubusercontent.com/37410226/219007802-b8adc5d1-0c6c-4bea-a55f-46714dda13f5.png)
-
+![image](https://user-images.githubusercontent.com/37410226/219046095-f72765af-06cd-4dd1-babd-d31173495ca6.png)
 
 Once there, you have to manually create those three Collision Channels.
 
