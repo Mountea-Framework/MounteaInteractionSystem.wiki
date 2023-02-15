@@ -105,4 +105,5 @@ Object Channels are the following ones:
 * InteractionTrace
 
 Set *Default Response* to Ignore.
-![image](https://user-images.githubusercontent.com/37410226/219009747-2cdf84c6-51c3-4728-96e6-337ae5045d15.png)
+![image](https://user-images.githubusercontent.com/37410226/219010017-a2d8cf90-ced6-48a7-834b-ef1cb8ee7ae0.png)
+
