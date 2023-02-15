@@ -50,3 +50,15 @@ It will ask you to restart your Editor.
 If you are using the GitHub release, the plugin should be installed by default. If not, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
 
 It will ask you to restart your Editor.
+
+***
+# 4. Open the Project
+If you are opening the project for the first time, you will be greeted by a `Welcome Screen`. This popup window shows:
+* If you open the project for the first time
+* If a new version is released
+
+`Welcome Screen` contains useful links as well as full **Changelog**, so you can see what version with what features.
+
+❗ `Welcome Screen` requests those data from GitHub page, so if you have no access to the internet, this popup will not show any Changelog information ❗
+
+![image](https://user-images.githubusercontent.com/37410226/219003501-a0f72d3a-4537-4bbc-bea6-272191a67b78.png)
