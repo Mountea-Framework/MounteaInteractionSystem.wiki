@@ -13,6 +13,7 @@ There are always two versions:
 
 The _Binaries_ version skips the code build when opening the project and is recommended for Blueprint-based projects.
 
+***
 # 2. Instal the Plugin
 ## Marketplace
 Epic Games Launcher does the job for you, so you can continue to another chapter.
@@ -33,3 +34,15 @@ If you instal the plugin in Engine Folder, this plugin will be available to all 
 Installation to Engine Folder requires you to drop the plugin into: `...`/`EngineFolder`/`EngineVersionFolder`/`Engine`/`Plugins`/
 
 Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_version}`
+
+***
+# 3. Enable the Plugin
+## Marketplace
+If you are opening the project for the first time, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
+
+It will ask you to restart your Editor.
+
+## GitHub
+If you are using the GitHub release, the plugin should be installed by default. If not, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
+
+It will ask you to restart your Editor.
