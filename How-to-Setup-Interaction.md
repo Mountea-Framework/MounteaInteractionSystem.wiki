@@ -12,3 +12,24 @@ There are always two versions:
 * ActorInteractionPlugin_Binaries
 
 The _Binaries_ version skips the code build when opening the project and is recommended for Blueprint-based projects.
+
+# 2. Instal the Plugin
+## Marketplace
+Epic Games Launcher does the job for you, so you can continue to another chapter.
+
+## GitHub
+With the GitHub release, there are two ways to install the plugin. Both have their advantages and disadvantages.
+
+### Game Folder
+If you instal the plugin in Game Folder, this plugin will be available for this specific project only. If you are using the Blueprint project, it might require creating a dummy C++ class for packaging.
+
+Installation to Game Folder requires you to drop the plugin into: `...`/`ProjectFolder`/`Plugins`
+
+If you have no `Plugins` folder, simply create a new one.
+
+### Engine Folder
+If you instal the plugin in Engine Folder, this plugin will be available to all projects using this Version! With Engine Folder you shouldn't need to create a dummy C++ class for packaging.
+
+Installation to Engine Folder requires you to drop the plugin into: `...`/`EngineFolder`/`EngineVersionFolder`/`Engine`/`Plugins`/
+
+Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_version}`
