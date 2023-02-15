@@ -41,6 +41,7 @@ Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_ve
 If you are opening the project for the first time, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
 
 ![image](https://user-images.githubusercontent.com/37410226/219002944-7f3baaec-5b25-4ad2-bc50-812db0c8b480.png)
+
 ![image](https://user-images.githubusercontent.com/37410226/219003180-ea75f536-2039-4c2e-bca9-89ce2aaa1c26.png)
 
 
@@ -62,3 +63,46 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 ❗ `Welcome Screen` requests those data from GitHub page, so if you have no access to the internet, this popup will not show any Changelog information ❗
 
 ![image](https://user-images.githubusercontent.com/37410226/219003501-a0f72d3a-4537-4bbc-bea6-272191a67b78.png)
+
+***
+# 5. Before you Start
+Before you start creating any super complex interactions, there are a few steps that must be done. In order to make everything work, you should set up default values and collision channels. So let's start with those annoying configurations before so we can focus on interactions later.
+
+### Collision Channels
+Actor Interaction Plugin can simply work out of the box with collision channels Engine contains by default, but it is much safer to use custom ones. Fear not, it might sound scary, but it is not at all! I have even prepared those collision channels for you!
+
+#### Config Files
+Open the `{project_folder}`/`Config`/`DefaultEngine.ini` file (works fine in Notepad, but I recommend to use Visual Studio Code).
+
+Search for `[/Script/Engine.CollisionProfile]`. 
+
+Once you find this part of the config file, all you have to do is to paste the following lines to the very end.
+```
++DefaultChannelResponses=(Channel=ECC_GameTraceChannel1,DefaultResponse=ECR_Ignore,bTraceType=True,bStaticObject=False,Name="InteractionTrace")
++DefaultChannelResponses=(Channel=ECC_GameTraceChannel2,DefaultResponse=ECR_Ignore,bTraceType=False,bStaticObject=False,Name="InteractionOverlap")
++DefaultChannelResponses=(Channel=ECC_GameTraceChannel3,DefaultResponse=ECR_Ignore,bTraceType=False,bStaticObject=False,Name="InteractionHover")
+```
+
+And you have done it! 
+
+##### Project Settings
+If you want more user friendly approach, you can do it from the Engine interface. Go to `Edit`/`Project Settings`/`Collision`.
+![image](https://user-images.githubusercontent.com/37410226/219007802-b8adc5d1-0c6c-4bea-a55f-46714dda13f5.png)
+
+
+Once there, you have to manually create those three Collision Channels.
+
+###### Object Channel
+Object Channels are the following ones:
+* InteractionOverlap
+* InteractionHover
+
+Set *Default Response* to Ignore.
+![image](https://user-images.githubusercontent.com/37410226/219008559-f205b2eb-d0f0-4cef-9467-4c4426881696.png)
+
+###### Trace Channel
+Object Channels are the following ones:
+* InteractionTrace
+
+Set *Default Response* to Ignore.
+![image](https://user-images.githubusercontent.com/37410226/219009747-2cdf84c6-51c3-4728-96e6-337ae5045d15.png)
