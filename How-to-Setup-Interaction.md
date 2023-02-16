@@ -174,10 +174,9 @@ Other options can be left as they are. If you are interested in how they work, e
 # 6. Interactable
 
 ## Add Interactable Component
-For this scenario, I will create a new Actor to show you the complete setup, however, while this logic is translated to existing Actors as well.
+For this scenario, I will create a new Actor to show you the complete setup, however, this logic is translated to existing Actors as well.
 
 Let's create a new Actor and call it *BP_InterctableShowcaseActor*.
-
 <p align="left">
   <img src="https://user-images.githubusercontent.com/37410226/219371897-a4ec19ac-48a5-4ff1-b25a-50d4f72781f1.png" />
 </p>
