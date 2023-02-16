@@ -148,5 +148,15 @@ Once all the setup is done, we can finally start using the Interactions Componen
 For this scenario, I will use `Third Person Example` so everyone can follow those steps. Let's open the `ThirdPersonCharacter` blueprint. We all should see the same screen as this one.
 ![image](https://user-images.githubusercontent.com/37410226/219336111-815c49c2-61bb-4166-8ce6-2028fcf6fd7d.png)
 
-The next step is to select the **+Add Component** button and search for *Interactor*. Actor Interactor Plugin comes with three C++ based classes, which are under the *Interaction* category and two Blueprint-based classes, which will be under the *Custom* category. Blueprint classes have *BPC* prefix.
+The next step is to select the **+Add Component** button and search for *Interactor*. Actor Interactor Plugin comes with three C++ based classes, which are under the *Interaction* category and two Blueprint-based classes, which will be under the *Custom* category. Blueprint classes have *BPC* prefixes.
 ![image](https://user-images.githubusercontent.com/37410226/219336598-6345e665-9ab1-4d46-9462-0021cac1c0cc.png)
+
+Blueprint classes provide the ability to override and extend C++ logic. By default, there is no extra functionality tied to Blueprint classes so it should not matter which one you choose. I will choose C++ class with this example.
+
+You can choose from three options:
+* _Interactor Component_: **DEPRECATED**, please don't use
+* _Interactor Component Trace_: Basically a tracing laser from a specified location, either eyes or given one
+* _Interacto Component Overlap_: Passive component used to determine whether overlapping is with a collision of Interactable Component
+
+For our example I will choose *Interactor Component Trace*. After you select the Component from the **+Add Component* menu, you need to compile. You should see this scree.
+![image](https://user-images.githubusercontent.com/37410226/219341690-73d12818-7f58-450c-b05d-694e8e8d15f8.png)
