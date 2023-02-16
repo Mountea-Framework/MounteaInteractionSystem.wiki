@@ -112,7 +112,7 @@ Let's open `Edit`/`Project Settings`/`Actor Interaction Plugin` settings and foc
 ![image](https://user-images.githubusercontent.com/37410226/219010597-2474fad4-e969-49a8-98be-da6c92dc7bbd.png)
 
 #### Editor
-##### Enabled Editor Debug
+##### Enable Editor Debug
 Globally enables/disables Editor Debug. If enabled, you can enable editor debug for each Component. If globally disabled, local settings are considered false.
 
 #### Widget
@@ -128,4 +128,8 @@ It is valued in Seconds, therefore lower the value, the more frequent the update
 ##### Interactable Default Widget Class
 Widget Blueprint Class which will be used as the Default one.
 
-❗ Only classes which Implement `ActorInteractionWidget` Interface are allowed ❗ 
+❗ Only classes which Implement `ActorInteractionWidget` Interface are allowed ❗
+
+#### Interaction Data
+##### Interactable Default Data Table
+Data Table reference which will be used as the default one.
