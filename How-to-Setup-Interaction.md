@@ -158,5 +158,5 @@ You can choose from three options:
 * _Interactor Component Trace_: Basically a tracing laser from a specified location, either eyes or given one
 * _Interacto Component Overlap_: Passive component used to determine whether overlapping is with a collision of Interactable Component
 
-For our example I will choose *Interactor Component Trace*. After you select the Component from the **+Add Component* menu, you need to compile. You should see this scree.
+For our example I will choose *Interactor Component Trace*. After you select the Component from the **+Add Component** menu, you need to compile. You should see this scree.
 ![image](https://user-images.githubusercontent.com/37410226/219341690-73d12818-7f58-450c-b05d-694e8e8d15f8.png)
