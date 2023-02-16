@@ -162,5 +162,10 @@ For our example, I will choose *Interactor Component Trace*. After you select th
 ![image](https://user-images.githubusercontent.com/37410226/219341690-73d12818-7f58-450c-b05d-694e8e8d15f8.png)
 
 #### Interactor Component Setup
-As you can see, there are multiple categories under the *Interaction* detail tab. The most important ones are all located in the *Required* category.
+As you can see, there are multiple categories under the **Interaction** detail tab. The most important ones are all located in the **Required** category.
 ![image](https://user-images.githubusercontent.com/37410226/219342630-63ba3a5c-d332-4477-a53f-2071deb7880f.png)
+
+To get the best results, let's select **Collision Channel** and pick *Interaction Trace* value we have created in the [Collision Setup](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/How-to-Setup-Interaction#collision-channels). This way your tracing won't affect any other channels.
+
+Other options can be left as they are. If you are interested in how they work, each of them has an explanation tooltip and Wiki page. So your Interactor should be good to go as it is.
+![image](https://user-images.githubusercontent.com/37410226/219344561-755b21a8-6713-460d-9689-c9680129474e.png)
