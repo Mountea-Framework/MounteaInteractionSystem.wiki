@@ -193,4 +193,5 @@ In order to have something to interact with, our Actor needs some Mesh! So let's
 
 ## Add Interactable Component
 Once you have added the Static mesh, you can add Interactable the same way. **+Add Component** and select *Interactable*. Like with the *Interactor*, there are many options to pick from.
-![image](https://user-images.githubusercontent.com/37410226/219423580-d55734fc-033b-471f-8eac-7ffa332778d3.png)
+![image](https://user-images.githubusercontent.com/37410226/219423890-a3a26ac9-af67-44c8-9619-16b60e87b96d.png)
+
