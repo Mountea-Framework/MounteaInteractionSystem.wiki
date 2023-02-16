@@ -130,8 +130,23 @@ It is valued in Seconds, therefore lower the value, the more frequent the update
 ##### Interactable Default Widget Class
 Widget Blueprint Class which will be used as the Default one.
 
-❗ Only classes which Implement `ActorInteractionWidget` Interface are allowed ❗
+❗ Only classes which Implement the `ActorInteractionWidget` Interface are allowed ❗
 
 #### Interaction Data
 ##### Interactable Default Data Table
 Data Table reference which will be used as the default one.
+
+***
+# 6. Interactor
+Once all the setup is done, we can finally start using the Interactions Components! And we should start with the Interactor Component, which is easier to set up and doesn't contain that many variables to fiddle with.
+
+`Interactor Component` provides the *active* part of the Interaction process, let's imagine it as the player's eyes. Those can be of course assigned to NPCs as well, as this system is not limited to player input, which allows *smart* NPC behaviours. There are two *master* components:
+* _Interactor Component_: **DEPRECATED**, for legacy projects usage only
+* _Interactor Component Base_: The new system which is recommended to use
+
+### Add Interactor Component
+For this scenario, I will use `Third Person Example` so everyone can follow those steps. Let's open the `ThirdPersonCharacter` blueprint. We all should see the same screen as this one.
+![image](https://user-images.githubusercontent.com/37410226/219336111-815c49c2-61bb-4166-8ce6-2028fcf6fd7d.png)
+
+The next step is to select the **+Add Component** button and search for *Interactor*. Actor Interactor Plugin comes with three C++ based classes, which are under the *Interaction* category and two Blueprint-based classes, which will be under the *Custom* category. Blueprint classes have *BPC* prefix.
+![image](https://user-images.githubusercontent.com/37410226/219336598-6345e665-9ab1-4d46-9462-0021cac1c0cc.png)
