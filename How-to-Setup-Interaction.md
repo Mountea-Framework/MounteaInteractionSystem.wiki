@@ -187,8 +187,9 @@ Once the Actor is created, you should see a very similar screen to this one.
 <p align="left">
   <img src="https://user-images.githubusercontent.com/37410226/219379052-a9883669-fea4-4ac7-a802-d8e47307b24e.png" />
 </p>
-In order to have something to interact with, our Actor needs some Mesh! So let's add a simple Cube for this example (but if you want more interesting shapes, check out [Unreal Bucket](https://www.unrealengine.com/marketplace/en-US/product/3ce48046720d4a66b4f804b0d135a820), they have amazing assets!) and work with this one.
-![image](https://user-images.githubusercontent.com/37410226/219404348-51bc99ba-43db-4b62-a5d3-a515c7ea7496.png)
-With our glorious Cube mesh.
-![image](https://user-images.githubusercontent.com/37410226/219404561-81ce9227-a1e8-4b8c-a61d-79b17ad97f80.png)
+In order to have something to interact with, our Actor needs some Mesh! So let's add a simple Cube for this example (but if you want more interesting shapes, check out Unreal Bucket, they have amazing assets!) and work with this one.
+<p align="center" width="100%">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/219404348-51bc99ba-43db-4b62-a5d3-a515c7ea7496.png">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/219404561-81ce9227-a1e8-4b8c-a61d-79b17ad97f80.png">
+</p>
 
