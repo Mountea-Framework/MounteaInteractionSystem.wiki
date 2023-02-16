@@ -122,6 +122,7 @@ Defines "Tick" frequency for widgets. Actor Interaction Plugin is not using Tick
 It is valued in Seconds, therefore lower the value, the more frequent the update is. 
 
 ❗ 0.001 is lowest possible value you can set ❗
+
 ❗ Very low values might resolve in very poor performance ❗
 
 ##### Interactable Default Widget Class
