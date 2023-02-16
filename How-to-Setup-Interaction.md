@@ -195,3 +195,14 @@ In order to have something to interact with, our Actor needs some Mesh! So let's
 Once you have added the Static mesh, you can add Interactable the same way. **+Add Component** and select *Interactable*. Like with the *Interactor*, there are many options to pick from.
 ![image](https://user-images.githubusercontent.com/37410226/219423890-a3a26ac9-af67-44c8-9619-16b60e87b96d.png)
 
+This is the same case we had with **Interactor Components**.
+5 Blueprint classes and 6 C++ classes, where 1 class is DEPRECATED.
+* _Interactable Component_: **DEPRECATED**, do not use
+* _Interactable Component Auto_: Does automatically finishes interaction, no input is needed. Useful for *Capture the Flag* and similar gamemodes.
+* _Interactable Component Hold_: Requires input to be held for a specified duration, key E on a keyboard for 3 seconds, for instance.
+* _Interactable Component Hover_: **WIP** component which should be working with *top down* gamemodes and should only react to coursors.
+* _Interactable Component Mash_: Requires multiple inputs to be pressed within a specified time frame.
+* _Interactable Component Press_: Requires input to be pressed.
+
+For our example, I will choose *Interactable Component Hold*. After you select the Component from the **+Add Component** menu, you need to compile. You should see this screen.
+![image](https://user-images.githubusercontent.com/37410226/219426413-a511ff7a-bd53-492a-846a-bb8ed7489ab3.png)
