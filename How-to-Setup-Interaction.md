@@ -183,3 +183,7 @@ Let's create a new Actor and call it *BP_InterctableShowcaseActor*.
 <p align="left">
   <img src="https://user-images.githubusercontent.com/37410226/219378743-26284dc3-e24b-429c-923d-c64959e2bbfd.png" />
 </p>
+Once the Actor is created, you should see a very similar screen to this one.
+<p align="left">
+  <img src="https://user-images.githubusercontent.com/37410226/219379052-a9883669-fea4-4ac7-a802-d8e47307b24e.png" />
+</p>
