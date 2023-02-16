@@ -107,6 +107,8 @@ Set *Default Response* to Ignore.
 ![image](https://user-images.githubusercontent.com/37410226/219010017-a2d8cf90-ced6-48a7-834b-ef1cb8ee7ae0.png)
 
 ### Interaction Defaults
+Interaction Defaults are a useful way to setup default values and have some safe backup if you accidentally break anything. Current implementation uses Defaults for all Components, in the future there are plans to add `Presets`, which will be then assignable to Components.
+
 Let's open `Edit`/`Project Settings`/`Actor Interaction Plugin` settings and focus on variables we can set up here. `Actor Interaction Plugin` is located at the very bottom of the list, under the `Mountea Framework` category.
 
 ![image](https://user-images.githubusercontent.com/37410226/219010597-2474fad4-e969-49a8-98be-da6c92dc7bbd.png)
