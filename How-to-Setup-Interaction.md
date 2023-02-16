@@ -180,3 +180,6 @@ Let's create a new Actor and call it *BP_InterctableShowcaseActor*.
 <p align="left">
   <img src="https://user-images.githubusercontent.com/37410226/219371897-a4ec19ac-48a5-4ff1-b25a-50d4f72781f1.png" />
 </p>
+<p align="left">
+  <img src="https://user-images.githubusercontent.com/37410226/219378743-26284dc3-e24b-429c-923d-c64959e2bbfd.png" />
+</p>
