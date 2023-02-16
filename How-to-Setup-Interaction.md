@@ -173,7 +173,7 @@ Other options can be left as they are. If you are interested in how they work, e
 ***
 # 6. Interactable
 
-## Add Interactable Component
+## Prepare the Actor
 For this scenario, I will create a new Actor to show you the complete setup, however, this logic is translated to existing Actors as well.
 
 Let's create a new Actor and call it *BP_InterctableShowcaseActor*.
@@ -191,3 +191,5 @@ In order to have something to interact with, our Actor needs some Mesh! So let's
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/219404561-81ce9227-a1e8-4b8c-a61d-79b17ad97f80.png">
 </p>
 
+## Add Interactable Component
+Once you have added the Static mesh, you can add Interactable the same way. **+Add Component** and select *Interactable*. Like with the *Interactor*, there are many options to pick from.
