@@ -169,3 +169,6 @@ To get the best results, let's select **Collision Channel** and pick *Interactio
 
 Other options can be left as they are. If you are interested in how they work, each of them has an explanation tooltip and Wiki page. So your Interactor should be good to go as it is.
 ![image](https://user-images.githubusercontent.com/37410226/219344561-755b21a8-6713-460d-9689-c9680129474e.png)
+
+***
+# 6. Interactable
