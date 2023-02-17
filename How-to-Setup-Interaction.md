@@ -289,6 +289,14 @@ To be able to do any interactions, you need to place your Interactable Actor to 
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219646369-6f6e752f-d855-419d-8a0a-8ae8098ec761.png">
 </p>
 
+## Widget size
+As you can see, the widget in the world has very strange dimensions.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219648859-397cf2ce-cb94-436f-b8eb-9ed29d4e8b14.png">
+</p>
+
+
+
 ## Fix Highlights <a name="highlights-play-editor">
 
 ***
