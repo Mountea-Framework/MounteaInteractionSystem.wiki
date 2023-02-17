@@ -253,12 +253,16 @@ Once done, there are two last things to do in the setup to make the interaction 
 Let's go one after another.
 
 #### Interactable Data <a name="data-setup-interactable-component">
-*Interactable Data* is a way to provide a modular aproach for setup. All you need to do is to create Data Table (or prefererably duplicate the one which comes with the Plugin) and fill that table with values. You can find *Interactable Data* under **Optional** category.
+*Interactable Data* is a way to provide a modular approach for setup. All you need to do is to create Data Table (or preferably duplicate the one which comes with the Plugin) and fill that table with values. You can find *Interactable Data* under **Optional** category.
 
 <p align="center" width="100%">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/219635366-121e6c44-cc37-4143-a905-31c245da9d44.png">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/219635046-4b5a4e67-d9f9-4cbd-a6dd-7803c97a4b6b.png">
 </p>
+
+##### Plugin Content
+If you can't see the plugin content, there is a simple way to enable it. In the **Content Browser** select **View Options** and enable **Plugin Content**.
+![image](https://user-images.githubusercontent.com/37410226/219637086-8831d32f-f845-4c55-89a1-c97fd8b1a0c1.png)
 
 
 ***
