@@ -25,6 +25,7 @@
     3. [Setup Component](#setup-interactable-component)
         1. [Interactable Data](#data-setup-interactable-component)
         2. [Widget Class](#widget-setup-interactable-component)
+8. [Play and fix Issues](#interactable-component)
 
 ***
 # 1. Download the Plugin <a name="download"></a>
@@ -274,7 +275,13 @@ You might have noticed that *Interactable Component* has separated category **Us
 
 You are allowed to select any *Widget Class* you like, however, **Validation** will inform you if your *Widget Class* does not:
 * Implement *ActorInteractionWidget* Interface
-* Inherit from *ActorInteractableWidget* classs
+* Inherit from *ActorInteractableWidget* class
+
+For our example, I have used *WBP_InteractableActorWidget_Example2*, which shows not just the slider, but values from the *Interactable Data* as well.
+
+***
+## 8. Play and fix Issues <a name="play-editor">
+
 
 ***
 ##### Notes
