@@ -19,6 +19,7 @@
 6. [Interactor Component](#interactor-component)
     1. [Add Component](#add-interactor-component)
     2. [Setup Component](#setup-interactor-component)
+        1. [Custom Trace Start](#customtrace-setup-interactor-component)
 7. [Interactable Component](#interactable-component)
     1. [Prepare Actor](#prepare-interactable-component)
     2. [Add Component](#add-interactable-component)
@@ -187,7 +188,7 @@ Once all the setup is done, we can finally start using the Interactions Componen
 * _Interactor Component_: **DEPRECATED**, for legacy projects usage only
 * _Interactor Component Base_: The new system which is recommended to use
 
-### Add Interactor Component <a name="add-interactor-component">
+## Add Interactor Component <a name="add-interactor-component">
 For this scenario, I will use `Third Person Example` so everyone can follow those steps. Let's open the `ThirdPersonCharacter` blueprint. We all should see the same screen as this one.
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219336111-815c49c2-61bb-4166-8ce6-2028fcf6fd7d.png">
@@ -210,7 +211,7 @@ For our example, I will choose *Interactor Component Trace*. After you select th
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219341690-73d12818-7f58-450c-b05d-694e8e8d15f8.png">
 </p>
 
-#### Interactor Component Setup <a name="setup-interactor-component">
+## Interactor Component Setup <a name="setup-interactor-component">
 As you can see, there are multiple categories under the **Interaction** detail tab. The most important ones are all located in the **Required** category.
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219342630-63ba3a5c-d332-4477-a53f-2071deb7880f.png">
@@ -222,6 +223,91 @@ Other options can be left as they are. If you are interested in how they work, e
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219344561-755b21a8-6713-460d-9689-c9680129474e.png">
 </p>
+
+### Use Custom Trace Location <a name="customtrace-setup-interactor-component">
+If you don't like the default tracing settings (these are using *Base Eye Height* from the Actor details), you can update the *Interactor* to use *Use Custom Start Transform*, which will trace from a specified transform (including rotation!).
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219692229-b8e9a918-8314-4406-99d6-dc72d2bc430c.png">
+</p>
+
+❗ **This option requires additional setup!** ❗
+
+### Scene Component
+Easiest way to get the tracing Start is to add a new *Scene Component*, simpliest Component that can be moved around. That will act as root for the tracing. Attach that Scene component to the Mesh and position it roughly where eyes should be.
+<p align="center" width="100%">
+    <img width="33%" src="https://user-images.githubusercontent.com/37410226/219692697-30ac3848-e391-40dc-aae4-ab882afcac63.png">
+    <img width="33%" src="https://user-images.githubusercontent.com/37410226/219692845-8fcd09a3-645d-45bd-bfe9-6e3f5931f920.png">
+    <img width="33%" src="https://user-images.githubusercontent.com/37410226/219693274-2b40e55a-5052-43c9-a174-65815193fec4.png">
+</p>
+
+Now the trickiest part where the Tracing start is updated. 
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219694807-8bec0004-8f82-41d2-a29b-24a1c90f2a3f.png">
+</p>
+
+What happens here:
+* In *Tick* we control whether we are actually using the *Custom Trace Start* or not
+* If we do, we the call *Set Custom Trace Start* from the *Interactor Component Trace*
+* * To the *Trace Start* we feed *GetWorldTransform* from newly created *Scene* component
+
+If you feel super lazy, you can use this snipped and just feed the *Interactor Component Trace* and the *Scene* Component
+```
+Begin Object Class=/Script/BlueprintGraph.K2Node_Event Name="K2Node_Event_0"
+   EventReference=(MemberParent=Class'"/Script/Engine.Actor"',MemberName="ReceiveTick")
+   bOverrideFunction=True
+   NodePosX=48
+   NodePosY=-2304
+   NodeGuid=ED0B698E4C5762D8B4BBB8A64D9883CE
+   CustomProperties Pin (PinId=9404A42B46F720D555DEC4A18A51D701,PinName="OutputDelegate",Direction="EGPD_Output",PinType.PinCategory="delegate",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(MemberParent=Class'"/Script/Engine.Actor"',MemberName="ReceiveTick"),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=True,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=671410DD45AC0116467C669BE0129838,PinName="then",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=True,LinkedTo=(K2Node_IfThenElse_0 DAD080B341FC97ADCA77688048B79923,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=562A46FD470BAD6A10FFBEA794BAA017,PinName="DeltaSeconds",PinToolTip="Delta Seconds\nFloat",Direction="EGPD_Output",PinType.PinCategory="float",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,DefaultValue="0.0",AutogeneratedDefaultValue="0.0",PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_1"
+   bIsPureFunc=True
+   bIsConstFunc=True
+   FunctionReference=(MemberParent=Class'"/Script/ActorInteractionPlugin.ActorInteractorComponentTrace"',MemberName="GetUseCustomStartTransform")
+   NodePosX=48
+   NodePosY=-2192
+   NodeGuid=5E73FBC24018F0A3AC1862A3E576A839
+   CustomProperties Pin (PinId=ED58919B47445532074EF899E6C63A9F,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinToolTip="Target\nInteractor Component Trace Object Reference",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject=Class'"/Script/ActorInteractionPlugin.ActorInteractorComponentTrace"',PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,LinkedTo=(K2Node_VariableGet_3 AC2A3D24490DC4AC4CFF439408998AFC,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=1B739D7F484F06BF6670E88B482CF6FD,PinName="ReturnValue",PinToolTip="Return Value\nBoolean\n\nReturns whether using Custom Trace Transform.",Direction="EGPD_Output",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,DefaultValue="false",AutogeneratedDefaultValue="false",LinkedTo=(K2Node_IfThenElse_0 EFBCB0094CCFE58CD2EA08B179C5442E,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_IfThenElse Name="K2Node_IfThenElse_0"
+   NodePosX=192
+   NodePosY=-2304
+   NodeGuid=7892A31E44AE63313A4EC6BAD609D91A
+   CustomProperties Pin (PinId=DAD080B341FC97ADCA77688048B79923,PinName="execute",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,LinkedTo=(K2Node_Event_0 671410DD45AC0116467C669BE0129838,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=EFBCB0094CCFE58CD2EA08B179C5442E,PinName="Condition",PinType.PinCategory="bool",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,DefaultValue="true",AutogeneratedDefaultValue="true",LinkedTo=(K2Node_CallFunction_1 1B739D7F484F06BF6670E88B482CF6FD,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=DE8EA74A428B3452E4C8C5892FEE0E7E,PinName="then",PinFriendlyName=NSLOCTEXT("K2Node", "true", "true"),Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,LinkedTo=(K2Node_CallFunction_3 70895A684A4167C0B672BC9274F423CF,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=9C10FD694B0187EB20C2FE91081BBF63,PinName="else",PinFriendlyName=NSLOCTEXT("K2Node", "false", "false"),Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_3"
+   FunctionReference=(MemberParent=Class'"/Script/ActorInteractionPlugin.ActorInteractorComponentTrace"',MemberName="SetCustomTraceStart")
+   NodePosX=400
+   NodePosY=-2320
+   NodeGuid=2190359C4FB230E8B4138BAF91D8C441
+   CustomProperties Pin (PinId=70895A684A4167C0B672BC9274F423CF,PinName="execute",PinToolTip="\nExec",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,LinkedTo=(K2Node_IfThenElse_0 DE8EA74A428B3452E4C8C5892FEE0E7E,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=F747C5C14D5BDB6EC329A5A45D44DC3B,PinName="then",PinToolTip="\nExec",Direction="EGPD_Output",PinType.PinCategory="exec",PinType.PinSubCategory="",PinType.PinSubCategoryObject=None,PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=F7F964A74FBF639543F2F18AB81FB041,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinToolTip="Target\nInteractor Component Trace Object Reference",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject=Class'"/Script/ActorInteractionPlugin.ActorInteractorComponentTrace"',PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,LinkedTo=(K2Node_VariableGet_1 AC2A3D24490DC4AC4CFF439408998AFC,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=D088397345E2E793521CD3B978479ED1,PinName="TraceStart",PinToolTip="Trace Start\nTransform\n\nValue to be used as Custom Trace Start.",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject=ScriptStruct'"/Script/CoreUObject.Transform"',PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,LinkedTo=(K2Node_CallFunction_4 E112B1C44ABF02E13C74B9A7376B80D5,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+Begin Object Class=/Script/BlueprintGraph.K2Node_CallFunction Name="K2Node_CallFunction_4"
+   bIsPureFunc=True
+   bIsConstFunc=True
+   FunctionReference=(MemberParent=Class'"/Script/Engine.SceneComponent"',MemberName="K2_GetComponentToWorld")
+   NodePosX=400
+   NodePosY=-2128
+   NodeGuid=9522267C4F471F9845D83798C6A9082B
+   CustomProperties Pin (PinId=1E64587344EF174835A4CBB1A8DB0C70,PinName="self",PinFriendlyName=NSLOCTEXT("K2Node", "Target", "Target"),PinToolTip="Target\nScene Component Object Reference",PinType.PinCategory="object",PinType.PinSubCategory="",PinType.PinSubCategoryObject=Class'"/Script/Engine.SceneComponent"',PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,LinkedTo=(K2Node_VariableGet_2 46CD3E62469C1E021133ADACE89E1043,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+   CustomProperties Pin (PinId=E112B1C44ABF02E13C74B9A7376B80D5,PinName="ReturnValue",PinToolTip="Return Value\nTransform\n\nGet the current component-to-world transform for this component",Direction="EGPD_Output",PinType.PinCategory="struct",PinType.PinSubCategory="",PinType.PinSubCategoryObject=ScriptStruct'"/Script/CoreUObject.Transform"',PinType.PinSubCategoryMemberReference=(),PinType.PinValueType=(),PinType.ContainerType=None,PinType.bIsReference=False,PinType.bIsConst=False,PinType.bIsWeakPointer=False,PinType.bIsUObjectWrapper=False,LinkedTo=(K2Node_CallFunction_3 D088397345E2E793521CD3B978479ED1,),PersistentGuid=00000000000000000000000000000000,bHidden=False,bNotConnectable=False,bDefaultValueIsReadOnly=False,bDefaultValueIsIgnored=False,bAdvancedView=False,bOrphanedPin=False,)
+End Object
+
+```
+
+❗ For futher optimization we strongly suggest to use **Timers** instead of *Tick* ❗
+
+### Sockets
+Sockets work the same way as *Scene Components* do, the only difference is that you request for the *Socket Transform* from the *Mesh*.
 
 ***
 # 7. Interactable <a name="interactable-component">
@@ -303,7 +389,7 @@ You are allowed to select any *Widget Class* you like, however, **Validation** w
 For our example, I have used *WBP_InteractableActorWidget_Example2*, which shows not just the slider, but values from the *Interactable Data* as well.
 
 ***
-# 8. Play and fix Issues <a name="play-editor">
+# 8. Fix Issues <a name="play-editor">
 
 ## Place Actor <a name="place-play-editor">
 To be able to do any interactions, you need to place your Interactable Actor to Level. I assume you know how to drag and drop actors from Content Browser to the Level. If not, join our <a href="https://discord.gg/2vXWEEN">Support Discord</a>.
@@ -471,8 +557,6 @@ Now, you should be able to see the progress! I have switched *Widget Class* so i
 </p>
 
 ***
-# Notes
-* Convert to PDF [Markdown to PDF](https://www.markdowntopdf.com/)
 # Plugin Content <a name="plugin-content">
 If you can't see the plugin content, there is a simple way to enable it. In the **Content Browser** select **View Options** and enable **Plugin Content**.
 <p align="center" width="100%">
