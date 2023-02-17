@@ -242,6 +242,25 @@ Similarly to *Interactor Components* there is *Interaction* Category with Subcat
 To change the transform of the *Interactable Component* use the Gizmos. Once you move the *Interactable* a bit up, you can see that there is *Billboard*, which shows you where exactly the Component is. This *Billboard* is visible only in Editor.
 ![image](https://user-images.githubusercontent.com/37410226/219613349-a263480a-c2d8-4125-bb36-79738c834a20.png)
 
+### Interactable Component Setup 
+Same as with *Interactor Components*, the most important ones are all located in the **Required** category in the **Interaction** category. And in the same manner you have setup the *Interactor Trace Component*, you should setup the *Interactable Component*. So update the Collision Channel to use *InteractionTrace* channel and compile.
+![image](https://user-images.githubusercontent.com/37410226/219633605-b7c03afb-dfc3-4031-b35a-94b59ecbb3e1.png)
+
+Once done, there are two last things to do in the setup to make the interaction work. Those are:
+* Interactable Data
+* Widget Class
+
+Let's go one after another.
+
+#### Interactable Data <a name="data-setup-interactable-component">
+*Interactable Data* is a way to provide a modular aproach for setup. All you need to do is to create Data Table (or prefererably duplicate the one which comes with the Plugin) and fill that table with values. You can find *Interactable Data* under **Optional** category.
+
+<p align="center" width="100%">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/219635366-121e6c44-cc37-4143-a905-31c245da9d44.png">
+    <img width="45%" src="https://user-images.githubusercontent.com/37410226/219635046-4b5a4e67-d9f9-4cbd-a6dd-7803c97a4b6b.png">
+</p>
+
+
 ***
 ##### Notes
 * Converted to PDF using https://www.markdowntopdf.com/
