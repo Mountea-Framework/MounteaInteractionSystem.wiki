@@ -25,7 +25,7 @@
     3. [Setup Component](#setup-interactable-component)
         1. [Interactable Data](#data-setup-interactable-component)
         2. [Widget Class](#widget-setup-interactable-component)
-8. [Play and fix Issues](#play-editor)
+8. [Fix Issues](#play-editor)
     1. [Widget Size](#widget-play-editor)
     2. [Fix Highlights](#highlights-play-editor)
         1. [Highlights through Player Pawn](#player-highlights-play-editor)
