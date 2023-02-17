@@ -262,8 +262,9 @@ Let's go one after another.
 
 ##### Plugin Content
 If you can't see the plugin content, there is a simple way to enable it. In the **Content Browser** select **View Options** and enable **Plugin Content**.
-![image](https://user-images.githubusercontent.com/37410226/219637086-8831d32f-f845-4c55-89a1-c97fd8b1a0c1.png)
-
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219637086-8831d32f-f845-4c55-89a1-c97fd8b1a0c1.png">
+</p>
 
 ***
 ##### Notes
