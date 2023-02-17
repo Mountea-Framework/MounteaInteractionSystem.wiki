@@ -271,7 +271,7 @@ To change the transform of the *Interactable Component* use the Gizmos. Once you
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219613349-a263480a-c2d8-4125-bb36-79738c834a20.png">
 </p>
 
-### Interactable Component Setup 
+## Interactable Component Setup <a name="#setup-interactable-component">
 Same as with *Interactor Components*, the most important ones are all located in the **Required** category in the **Interaction** category. And in the same manner you have setup the *Interactor Trace Component*, you should setup the *Interactable Component*. So update the Collision Channel to use *InteractionTrace* channel and compile.
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219633605-b7c03afb-dfc3-4031-b35a-94b59ecbb3e1.png">
@@ -289,12 +289,6 @@ Let's go one after another.
 <p align="center" width="100%">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/219635366-121e6c44-cc37-4143-a905-31c245da9d44.png">
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/219635046-4b5a4e67-d9f9-4cbd-a6dd-7803c97a4b6b.png">
-</p>
-
-##### Plugin Content
-If you can't see the plugin content, there is a simple way to enable it. In the **Content Browser** select **View Options** and enable **Plugin Content**.
-<p align="center" width="100%">
-    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219637086-8831d32f-f845-4c55-89a1-c97fd8b1a0c1.png">
 </p>
 
 #### Widget Class <a name="widget-setup-interactable-component">
@@ -362,7 +356,11 @@ We need to stay in the *PostProcess Volume* Settings for a bit longer, now we ne
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219656162-682fc6ca-f2df-4580-8037-8bfc16fe894e.png">
 </p>
 
+Now all you need to do is to locate those materials to use. *Actor Interaction Plugin* comes with many examples for free, all of them are located here: `ActorInteractionPlugin/Materials/PostProcessMaterials`. You can choose any you like. If you don't see the plugin content, [HERE](#plugin-content) you is how you enabled it.
 
+```
+(Weight=1.000000,Object=MaterialInstanceConstant'"/ActorInteractionPlugin/Materials/PostProcessMaterials/OutlineOverlayGlowing/MI_OutlineOverlayGlowing.MI_OutlineOverlayGlowing"')
+```
 
 ### 5.1 and newer
 If you are using Unreal Engine 5.1, you don't need to do anything! 5.1 version does support the older way of highlights, however, does work very well with native highlights and overlay materials.
@@ -370,3 +368,9 @@ If you are using Unreal Engine 5.1, you don't need to do anything! 5.1 version d
 ***
 # Notes
 * Converted to PDF using https://www.markdowntopdf.com/
+
+# Plugin Content <a name="plugin-content">
+If you can't see the plugin content, there is a simple way to enable it. In the **Content Browser** select **View Options** and enable **Plugin Content**.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219637086-8831d32f-f845-4c55-89a1-c97fd8b1a0c1.png">
+</p>
