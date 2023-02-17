@@ -206,3 +206,6 @@ This is the same case we had with **Interactor Components**.
 
 For our example, I will choose *Interactable Component Hold*. After you select the Component from the **+Add Component** menu, you need to compile. You should see this screen.
 ![image](https://user-images.githubusercontent.com/37410226/219426413-a511ff7a-bd53-492a-846a-bb8ed7489ab3.png)
+
+Similarly to *Interactor Components* there is *Interaction* Category with Subcategories where all variables are displayed.
+![image](https://user-images.githubusercontent.com/37410226/219609842-32074a27-4015-4fe3-a753-7430d2d4868a.png)
