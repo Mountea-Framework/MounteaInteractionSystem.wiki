@@ -274,7 +274,7 @@ You might have noticed that *Interactable Component* has separated category **Us
 
 You are allowed to select any *Widget Class* you like, however, **Validation** will inform you if your *Widget Class* does not:
 * Implement *ActorInteractionWidget* Interface
-* Inherits from *ActorInteractableWidget* class
+* Inherit from *ActorInteractableWidget* classs
 
 ***
 ##### Notes
