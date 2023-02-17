@@ -1,10 +1,22 @@
-# 1. Download the Plugin
-## Marketplace
+# Table of contents
+1. [Download the Plugin](#download)
+    1. [Marketplace Download](#marketplace-download)
+    2. [GitHub Download](#github-download)
+2. [Instal the Plugin](#install)
+    1. [Marketplace Installation](#marketplace-install)
+    2. [GitHub Installation](#github-install)
+        1. [Game Folder](#game-github-install)
+        1. [Engine Folder](#engine-github-install)
+3. [Another paragraph](#paragraph2)
+
+***
+# 1. Download the Plugin <a name="download"></a>
+## Marketplace <a name="marketplace-download"></a>
 If you have already the plugin claimed, simply select the plugin and install it to the Engine version you are working with. Marketplace release always supports the last three major releases according to [Epic Games policies](https://www.unrealengine.com/en-US/marketplace-guidelines?sessionInvalidated=true#263d).
 
 If you don't see your Engine version listed on the Marketplace, you can always download the GitHub release.
 
-## GitHub release
+## GitHub release <a name="github-download"></a>
 If you feel experimental or simply need an older project to work with, the GitHub release page got you covered. All releases are listed [HERE](https://github.com/Mountea-Framework/ActorInteractionPlugin/releases). 
 
 There are always two versions:
@@ -14,21 +26,21 @@ There are always two versions:
 The _Binaries_ version skips the code build when opening the project and is recommended for Blueprint-based projects.
 
 ***
-# 2. Instal the Plugin
-## Marketplace
+# 2. Instal the Plugin <a name="install"></a>
+## Marketplace <a name="marketplace-install"></a>
 Epic Games Launcher does the job for you, so you can continue to another chapter.
 
-## GitHub
+## GitHub <a name="github-install"></a>
 With the GitHub release, there are two ways to install the plugin. Both have their advantages and disadvantages.
 
-### Game Folder
+### Game Folder <a name="game-github-install"></a>
 If you instal the plugin in Game Folder, this plugin will be available for this specific project only. If you are using the Blueprint project, it might require creating a dummy C++ class for packaging.
 
 Installation to Game Folder requires you to drop the plugin into: `...`/`ProjectFolder`/`Plugins`
 
 If you have no `Plugins` folder, simply create a new one.
 
-### Engine Folder
+### Engine Folder <a name="engine-github-install"></a>
 If you instal the plugin in Engine Folder, this plugin will be available to all projects using this Version! With Engine Folder you shouldn't need to create a dummy C++ class for packaging.
 
 Installation to Engine Folder requires you to drop the plugin into: `...`/`EngineFolder`/`EngineVersionFolder`/`Engine`/`Plugins`/
@@ -215,3 +227,7 @@ Similarly to *Interactor Components* there is *Interaction* Category with Subcat
 
 To change the transform of the *Interactable Component* use the Gizmos. Once you move the *Interactable* a bit up, you can see that there is *Billboard*, which shows you where exactly the Component is. This *Billboard* is visible only in Editor.
 ![image](https://user-images.githubusercontent.com/37410226/219613349-a263480a-c2d8-4125-bb36-79738c834a20.png)
+
+***
+##### Notes
+* Converted to PDF using https://www.markdowntopdf.com/
