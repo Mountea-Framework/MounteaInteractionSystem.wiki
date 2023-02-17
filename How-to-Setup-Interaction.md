@@ -22,6 +22,9 @@
 7. [Interactable Component](#interactable-component)
     1. [Prepare Actor](#prepare-interactable-component)
     2. [Add Component](#add-interactable-component)
+    3. [Setup Component](#setup-interactable-component)
+        1. [Interactable Data](#data-setup-interactable-component)
+        2. [Widget Class](#widget-setup-interactable-component)
 
 ***
 # 1. Download the Plugin <a name="download"></a>
@@ -265,6 +268,13 @@ If you can't see the plugin content, there is a simple way to enable it. In the 
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219637086-8831d32f-f845-4c55-89a1-c97fd8b1a0c1.png">
 </p>
+
+#### Widget Class <a name="widget-setup-interactable-component">
+You might have noticed that *Interactable Component* has separated category **User Interface**. That is because the *Interactable Component* is a child class of *Widget Component*, which already provides this logic for us.
+
+You are allowed to select any *Widget Class* you like, however, **Validation** will inform you if your *Widget Class* does not:
+* Implement *ActorInteractionWidget* Interface
+* Inherits from *ActorInteractableWidget* class
 
 ***
 ##### Notes
