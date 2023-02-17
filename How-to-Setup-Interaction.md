@@ -17,6 +17,11 @@
         2. [Project Settings](#settings-collision-before-start)
     2. [Interaction Defaults](#defaults-before-start)
 6. [Interactor Component](#interactor-component)
+    1. [Add Component](#add-interactor-component)
+    2. [Setup Component](#setup-interactor-component)
+7. [Interactable Component](#interactable-component)
+    1. [Prepare Actor](#prepare-interactable-component)
+    2. [Add Component](#add-interactable-component)
 
 ***
 # 1. Download the Plugin <a name="download"></a>
@@ -165,7 +170,7 @@ Once all the setup is done, we can finally start using the Interactions Componen
 * _Interactor Component_: **DEPRECATED**, for legacy projects usage only
 * _Interactor Component Base_: The new system which is recommended to use
 
-### Add Interactor Component
+### Add Interactor Component <a name="add-interactor-component">
 For this scenario, I will use `Third Person Example` so everyone can follow those steps. Let's open the `ThirdPersonCharacter` blueprint. We all should see the same screen as this one.
 ![image](https://user-images.githubusercontent.com/37410226/219336111-815c49c2-61bb-4166-8ce6-2028fcf6fd7d.png)
 
@@ -182,7 +187,7 @@ You can choose from three options:
 For our example, I will choose *Interactor Component Trace*. After you select the Component from the **+Add Component** menu, you need to compile. You should see this screen.
 ![image](https://user-images.githubusercontent.com/37410226/219341690-73d12818-7f58-450c-b05d-694e8e8d15f8.png)
 
-#### Interactor Component Setup
+#### Interactor Component Setup <a name="setup-interactor-component">
 As you can see, there are multiple categories under the **Interaction** detail tab. The most important ones are all located in the **Required** category.
 ![image](https://user-images.githubusercontent.com/37410226/219342630-63ba3a5c-d332-4477-a53f-2071deb7880f.png)
 
@@ -192,9 +197,9 @@ Other options can be left as they are. If you are interested in how they work, e
 ![image](https://user-images.githubusercontent.com/37410226/219344561-755b21a8-6713-460d-9689-c9680129474e.png)
 
 ***
-# 6. Interactable
+# 7. Interactable <a name="interactable-component">
 
-## Prepare the Actor
+## Prepare the Actor <a name="prepare-interactable-component">
 For this scenario, I will create a new Actor to show you the complete setup, however, this logic is translated to existing Actors as well.
 
 Let's create a new Actor and call it *BP_InterctableShowcaseActor*.
@@ -212,7 +217,7 @@ In order to have something to interact with, our Actor needs some Mesh! So let's
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/219404561-81ce9227-a1e8-4b8c-a61d-79b17ad97f80.png">
 </p>
 
-## Add Interactable Component
+## Add Interactable Component <a name="add-interactable-component">
 Once you have added the Static mesh, you can add Interactable the same way. **+Add Component** and select *Interactable*. Like with the *Interactor*, there are many options to pick from.
 ![image](https://user-images.githubusercontent.com/37410226/219423890-a3a26ac9-af67-44c8-9619-16b60e87b96d.png)
 
