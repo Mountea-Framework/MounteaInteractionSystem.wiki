@@ -345,6 +345,23 @@ Open `Edit`/`Project Settings`/`Rendering` and set *Custom Depth-Stencil Pass* t
 </p>
 
 #### 2. PostProcess Volume
+Once the Custom Depth is enabled, you need to make sure you are using that render pass. And that is achieved by using **PostProcess Volume**. That can be found in *World Outliner* tab or placed new from *Place Actors* tab.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219655236-f2a840b1-6bc6-4c62-8152-d8aeaccc6a41.png">
+</p>
+
+#### Bounds
+To be sure this effect works everywhere, make sure the *PostProcess Volume* is set to *Unbound*.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219655636-831e7fa6-4f5b-4524-b9e5-ed2cf01d5def.png">
+</p>
+
+#### Materials
+We need to stay in the *PostProcess Volume* Settings for a bit longer, now we need to enabled *PostProcess Materials*, which are being displayed in the viewport. Add new Material and select from *Asset Reference* as shown below.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219656162-682fc6ca-f2df-4580-8037-8bfc16fe894e.png">
+</p>
+
 
 
 ### 5.1 and newer
