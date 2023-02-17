@@ -26,6 +26,8 @@
         1. [Interactable Data](#data-setup-interactable-component)
         2. [Widget Class](#widget-setup-interactable-component)
 8. [Play and fix Issues](#play-editor)
+    1. [Widget Size](#widget-play-editor)
+    2. [Fix Highlights](#highlights-play-editor)
 
 ***
 # 1. Download the Plugin <a name="download"></a>
@@ -314,7 +316,7 @@ To be able to do any interactions, you need to place your Interactable Actor to 
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219646369-6f6e752f-d855-419d-8a0a-8ae8098ec761.png">
 </p>
 
-## Widget size
+## Widget size <a name="widget-play-editor">
 As you can see, the widget in the world has very strange dimensions.
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219648859-397cf2ce-cb94-436f-b8eb-9ed29d4e8b14.png">
@@ -331,6 +333,22 @@ As you can see, the Widget now looks much better.
 </p>
 
 ## Fix Highlights <a name="highlights-play-editor">
+You might have noticed that our Interactable Acros is not highlighted. Don't worry, there is a simple fix for this.
+
+### 4.26 - 5.0
+If you are using Unreal Engine 4.26 to 5.0, you must follow following steps in order to get the highlight system work.
+
+#### 1. Project Settings
+Open `Edit`/`Project Settings`/`Rendering` and set *Custom Depth-Stencil Pass* to *Enabled with Stencil* value. This enables engine to draw Custom Depth which is used for outline calculations.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219654163-0efdd539-f6c0-4c79-9634-d589de76e104.png">
+</p>
+
+#### 2. PostProcess Volume
+
+
+### 5.1 and newer
+If you are using Unreal Engine 5.1, you don't need to do anything! 5.1 version does support the older way of highlights, however, does work very well with native highlights and overlay materials.
 
 ***
 # Notes
