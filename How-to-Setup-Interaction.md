@@ -374,6 +374,16 @@ Now you are good to go and try to play again and see the Cube being highlighted!
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219658291-42d1c434-47f3-47f9-9612-ecc55cc54d1e.png">
 </p>
 
+#### Fix glowing through Player
+You have noticed that the Cube is being highlighted and glows even through the Player Pawn.
+
+❗ This is not a bug, rather feature in Unreal Engine ❗
+
+There is a simple way to fix this. Just select the Player, select its mesh and under *Rendering* category enabled *Custom Depth pass* like in the screenshot below.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219660590-97ebb534-49e0-49de-ab5b-f8f5ebdd8bf2.png">
+</p>
+
 ### 5.1 and newer
 If you are using Unreal Engine 5.1, you don't need to do anything! 5.1 version does support the older way of highlights, however, does work very well with native highlights and overlay materials.
 
