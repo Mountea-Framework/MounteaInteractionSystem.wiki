@@ -25,7 +25,7 @@
     3. [Setup Component](#setup-interactable-component)
         1. [Interactable Data](#data-setup-interactable-component)
         2. [Widget Class](#widget-setup-interactable-component)
-8. [Play and fix Issues](#interactable-component)
+8. [Play and fix Issues](#play-editor)
 
 ***
 # 1. Download the Plugin <a name="download"></a>
