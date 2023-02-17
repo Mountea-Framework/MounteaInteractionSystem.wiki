@@ -28,6 +28,8 @@
 8. [Play and fix Issues](#play-editor)
     1. [Widget Size](#widget-play-editor)
     2. [Fix Highlights](#highlights-play-editor)
+        1. [Highlights through Player Pawn](#player-highlights-play-editor)
+    3. [Fix Input](#input-play-editor)
 
 ***
 # 1. Download the Plugin <a name="download"></a>
@@ -374,7 +376,7 @@ Now you are good to go and try to play again and see the Cube being highlighted!
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219658291-42d1c434-47f3-47f9-9612-ecc55cc54d1e.png">
 </p>
 
-#### Fix glowing through Player
+#### Fix glowing through Player <a name="player-highlights-play-editor">
 You have noticed that the Cube is being highlighted and glows even through the Player Pawn.
 
 ❗ This is not a bug, rather feature in Unreal Engine ❗
@@ -390,6 +392,8 @@ There is a simple way to fix this. Just select the Player, select its mesh and u
 
 ### 5.1 and newer
 If you are using Unreal Engine 5.1, you don't need to do anything! 5.1 version does support the older way of highlighting, however, does work very well with native highlights and overlay materials.
+
+## Fix Input <a name="input-play-editor">
 
 ***
 # Notes
