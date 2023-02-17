@@ -358,9 +358,21 @@ We need to stay in the *PostProcess Volume* Settings for a bit longer, now we ne
 
 Now all you need to do is to locate those materials to use. *Actor Interaction Plugin* comes with many examples for free, all of them are located here: `ActorInteractionPlugin/Materials/PostProcessMaterials`. You can choose any you like. If you don't see the plugin content, [HERE](#plugin-content) you is how you enabled it.
 
+If you feel extra lazy, you can simple copy the snippet below and paste in the empty refernce window.
+
 ```
 (Weight=1.000000,Object=MaterialInstanceConstant'"/ActorInteractionPlugin/Materials/PostProcessMaterials/OutlineOverlayGlowing/MI_OutlineOverlayGlowing.MI_OutlineOverlayGlowing"')
 ```
+
+In the end, you should see this settings.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219658162-b5a2c9ce-9d45-4407-8243-6bedc8b3ae30.png">
+</p>
+
+Now you are good to go and try to play again and see the Cube being highlighted!
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219658291-42d1c434-47f3-47f9-9612-ecc55cc54d1e.png">
+</p>
 
 ### 5.1 and newer
 If you are using Unreal Engine 5.1, you don't need to do anything! 5.1 version does support the older way of highlights, however, does work very well with native highlights and overlay materials.
