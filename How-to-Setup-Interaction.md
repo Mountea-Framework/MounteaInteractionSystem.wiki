@@ -92,7 +92,9 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 
 ❗ `Welcome Screen` requests those data from GitHub page, so if you have no access to the internet, this popup will not show any Changelog information ❗
 
-![image](https://user-images.githubusercontent.com/37410226/219003501-a0f72d3a-4537-4bbc-bea6-272191a67b78.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219003501-a0f72d3a-4537-4bbc-bea6-272191a67b78.png">
+</p>
 
 ***
 # 5. Before you Start <a name="before-start">
@@ -117,7 +119,9 @@ And you have done it!
 
 ##### Project Settings <a name="settings-collision-before-start">
 If you want more user friendly approach, you can do it from the Engine interface. Go to `Edit`/`Project Settings`/`Collision`.
-![image](https://user-images.githubusercontent.com/37410226/219046095-f72765af-06cd-4dd1-babd-d31173495ca6.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219046095-f72765af-06cd-4dd1-babd-d31173495ca6.png">
+</p>
 
 Once there, you have to manually create those three Collision Channels.
 
@@ -127,21 +131,26 @@ Object Channels are the following ones:
 * InteractionHover
 
 Set *Default Response* to Ignore.
-![image](https://user-images.githubusercontent.com/37410226/219008559-f205b2eb-d0f0-4cef-9467-4c4426881696.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219008559-f205b2eb-d0f0-4cef-9467-4c4426881696.png">
+</p>
 
 ###### Trace Channel
 Object Channels are the following ones:
 * InteractionTrace
 
 Set *Default Response* to Ignore.
-![image](https://user-images.githubusercontent.com/37410226/219010017-a2d8cf90-ced6-48a7-834b-ef1cb8ee7ae0.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219010017-a2d8cf90-ced6-48a7-834b-ef1cb8ee7ae0.png">
+</p>
 
 ### Interaction Defaults <a name="defaults-before-start">
 Interaction Defaults are a useful way to setup default values and have some safe backup if you accidentally break anything. Current implementation uses Defaults for all Components, in the future there are plans to add `Presets`, which will be then assignable to Components.
 
 Let's open `Edit`/`Project Settings`/`Actor Interaction Plugin` settings and focus on variables we can set up here. `Actor Interaction Plugin` is located at the very bottom of the list, under the `Mountea Framework` category.
-
-![image](https://user-images.githubusercontent.com/37410226/219010597-2474fad4-e969-49a8-98be-da6c92dc7bbd.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219010597-2474fad4-e969-49a8-98be-da6c92dc7bbd.png">
+</p>
 
 #### Editor
 ##### Enable Editor Debug
@@ -176,10 +185,14 @@ Once all the setup is done, we can finally start using the Interactions Componen
 
 ### Add Interactor Component <a name="add-interactor-component">
 For this scenario, I will use `Third Person Example` so everyone can follow those steps. Let's open the `ThirdPersonCharacter` blueprint. We all should see the same screen as this one.
-![image](https://user-images.githubusercontent.com/37410226/219336111-815c49c2-61bb-4166-8ce6-2028fcf6fd7d.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219336111-815c49c2-61bb-4166-8ce6-2028fcf6fd7d.png">
+</p>
 
 The next step is to select the **+Add Component** button and search for *Interactor*. Actor Interactor Plugin comes with three C++ based classes, which are under the *Interaction* category and two Blueprint-based classes, which will be under the *Custom* category. Blueprint classes have *BPC* prefixes.
-![image](https://user-images.githubusercontent.com/37410226/219336598-6345e665-9ab1-4d46-9462-0021cac1c0cc.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219336598-6345e665-9ab1-4d46-9462-0021cac1c0cc.png">
+</p>
 
 Blueprint classes provide the ability to override and extend C++ logic. By default, there is no extra functionality tied to Blueprint classes so it should not matter which one you choose. I will choose C++ class with this example.
 
@@ -189,16 +202,22 @@ You can choose from three options:
 * _Interacto Component Overlap_: Passive component used to determine whether overlapping is with a collision of Interactable Component
 
 For our example, I will choose *Interactor Component Trace*. After you select the Component from the **+Add Component** menu, you need to compile. You should see this screen.
-![image](https://user-images.githubusercontent.com/37410226/219341690-73d12818-7f58-450c-b05d-694e8e8d15f8.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219341690-73d12818-7f58-450c-b05d-694e8e8d15f8.png">
+</p>
 
 #### Interactor Component Setup <a name="setup-interactor-component">
 As you can see, there are multiple categories under the **Interaction** detail tab. The most important ones are all located in the **Required** category.
-![image](https://user-images.githubusercontent.com/37410226/219342630-63ba3a5c-d332-4477-a53f-2071deb7880f.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219342630-63ba3a5c-d332-4477-a53f-2071deb7880f.png">
+</p>
 
 To get the best results, let's select **Collision Channel** and pick *Interaction Trace* value we have created in the [Collision Setup](https://github.com/Mountea-Framework/ActorInteractionPlugin/wiki/How-to-Setup-Interaction#collision-channels). This way your tracing won't affect any other channels.
 
 Other options can be left as they are. If you are interested in how they work, each of them has an explanation tooltip and Wiki page. So your Interactor should be good to go as it is.
-![image](https://user-images.githubusercontent.com/37410226/219344561-755b21a8-6713-460d-9689-c9680129474e.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219344561-755b21a8-6713-460d-9689-c9680129474e.png">
+</p>
 
 ***
 # 7. Interactable <a name="interactable-component">
@@ -212,8 +231,8 @@ Let's create a new Actor and call it *BP_InterctableShowcaseActor*.
   <img width="45%" src="https://user-images.githubusercontent.com/37410226/219378743-26284dc3-e24b-429c-923d-c64959e2bbfd.png" />
 </p>
 Once the Actor is created, you should see a very similar screen to this one.
-<p align="left">
-  <img src="https://user-images.githubusercontent.com/37410226/219379052-a9883669-fea4-4ac7-a802-d8e47307b24e.png" />
+<p align="center" width="100%">
+  <img width="65%" src="https://user-images.githubusercontent.com/37410226/219379052-a9883669-fea4-4ac7-a802-d8e47307b24e.png" />
 </p>
 In order to have something to interact with, our Actor needs some Mesh! So let's add a simple Cube for this example (but if you want more interesting shapes, check out Unreal Bucket, they have amazing assets!) and work with this one.
 <p align="center" width="100%">
@@ -223,7 +242,9 @@ In order to have something to interact with, our Actor needs some Mesh! So let's
 
 ## Add Interactable Component <a name="add-interactable-component">
 Once you have added the Static mesh, you can add Interactable the same way. **+Add Component** and select *Interactable*. Like with the *Interactor*, there are many options to pick from.
-![image](https://user-images.githubusercontent.com/37410226/219423890-a3a26ac9-af67-44c8-9619-16b60e87b96d.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219423890-a3a26ac9-af67-44c8-9619-16b60e87b96d.png">
+</p>
 
 This is the same case we had with **Interactor Components**.
 5 Blueprint classes and 6 C++ classes, where 1 class is DEPRECATED.
@@ -244,11 +265,15 @@ For our example, I will choose *Interactable Component Hold*. After you select t
 Similarly to *Interactor Components* there is *Interaction* Category with Subcategories where all variables are displayed. *Interactable Components* are different to *Interactor Components*, because *Interactable Components* have transforms, while *Interactor Components* are just attached to the Actor. *Interactable Components*, on the other hand, can and should be positioned where they belong.
 
 To change the transform of the *Interactable Component* use the Gizmos. Once you move the *Interactable* a bit up, you can see that there is *Billboard*, which shows you where exactly the Component is. This *Billboard* is visible only in Editor.
-![image](https://user-images.githubusercontent.com/37410226/219613349-a263480a-c2d8-4125-bb36-79738c834a20.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219613349-a263480a-c2d8-4125-bb36-79738c834a20.png">
+</p>
 
 ### Interactable Component Setup 
 Same as with *Interactor Components*, the most important ones are all located in the **Required** category in the **Interaction** category. And in the same manner you have setup the *Interactor Trace Component*, you should setup the *Interactable Component*. So update the Collision Channel to use *InteractionTrace* channel and compile.
-![image](https://user-images.githubusercontent.com/37410226/219633605-b7c03afb-dfc3-4031-b35a-94b59ecbb3e1.png)
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219633605-b7c03afb-dfc3-4031-b35a-94b59ecbb3e1.png">
+</p>
 
 Once done, there are two last things to do in the setup to make the interaction work. Those are:
 * Interactable Data
@@ -296,9 +321,8 @@ As you can see, the widget in the world has very strange dimensions.
 </p>
 
 This can be easily fixed, however, keep in mind that this setting must be updated whenever you change the Widget class, as some are designed for different aspect ratios.
-
 <p align="center" width="100%">
-    <img width="100%" src="https://user-images.githubusercontent.com/37410226/219649965-de6e41b5-19ba-4208-af66-e37f5a6aa614.png">
+    <img width="80%" src="https://user-images.githubusercontent.com/37410226/219649965-de6e41b5-19ba-4208-af66-e37f5a6aa614.png">
 </p>
 
 As you can see, the Widget now looks much better.
