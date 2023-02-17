@@ -383,9 +383,13 @@ There is a simple way to fix this. Just select the Player, select its mesh and u
 <p align="center" width="100%">
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219660590-97ebb534-49e0-49de-ab5b-f8f5ebdd8bf2.png">
 </p>
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219660887-f516dc70-584f-4c66-becc-6f9754d99c94.png">
+</p>
+
 
 ### 5.1 and newer
-If you are using Unreal Engine 5.1, you don't need to do anything! 5.1 version does support the older way of highlights, however, does work very well with native highlights and overlay materials.
+If you are using Unreal Engine 5.1, you don't need to do anything! 5.1 version does support the older way of highlighting, however, does work very well with native highlights and overlay materials.
 
 ***
 # Notes
