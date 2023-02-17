@@ -402,6 +402,8 @@ Open `Edit`/`Project Settings`/`Input` and Add new **Action Mapping** and select
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219676759-a1820f1a-3bd7-4b1f-bb61-59b3b77e2400.png">
 </p>
 
+❗ We strongly recommend to use the new *Advanced Input System* in newer Engine Versions ❗
+
 ### Add Input to Player
 Adding new Input in the Player class is very simple. Open the Player class you are using (in this example it is **ThirdPersonCharacter**) in the **Event Graph**:
 * Right click and find *Interaction* event we have created
