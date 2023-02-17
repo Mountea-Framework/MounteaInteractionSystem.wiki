@@ -295,7 +295,16 @@ As you can see, the widget in the world has very strange dimensions.
     <img width="65%" src="https://user-images.githubusercontent.com/37410226/219648859-397cf2ce-cb94-436f-b8eb-9ed29d4e8b14.png">
 </p>
 
+This can be easily fixed, however, keep in mind that this setting must be updated whenever you change the Widget class, as some are designed for different aspect ratios.
 
+<p align="center" width="100%">
+    <img width="100%" src="https://user-images.githubusercontent.com/37410226/219649965-de6e41b5-19ba-4208-af66-e37f5a6aa614.png">
+</p>
+
+As you can see, the Widget now looks much better.
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219650130-6d0f41a7-1d6b-41e3-937f-8e7a97f0080d.png">
+</p>
 
 ## Fix Highlights <a name="highlights-play-editor">
 
