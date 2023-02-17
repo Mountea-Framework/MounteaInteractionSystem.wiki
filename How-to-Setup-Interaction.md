@@ -280,9 +280,17 @@ You are allowed to select any *Widget Class* you like, however, **Validation** w
 For our example, I have used *WBP_InteractableActorWidget_Example2*, which shows not just the slider, but values from the *Interactable Data* as well.
 
 ***
-## 8. Play and fix Issues <a name="play-editor">
+# 8. Play and fix Issues <a name="play-editor">
 
+## Place Actor <a name="place-play-editor">
+To be able to do any interactions, you need to place your Interactable Actor to Level. I assume you know how to drag and drop actors from Content Browser to the Level. If not, join our <a href="https://discord.gg/2vXWEEN">Support Discord</a>.
+
+<p align="center" width="100%">
+    <img width="65%" src="https://user-images.githubusercontent.com/37410226/219646369-6f6e752f-d855-419d-8a0a-8ae8098ec761.png">
+</p>
+
+## Fix Highlights <a name="highlights-play-editor">
 
 ***
-##### Notes
+# Notes
 * Converted to PDF using https://www.markdowntopdf.com/
