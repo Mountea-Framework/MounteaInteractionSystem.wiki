@@ -210,6 +210,7 @@ For our example, I will choose *Interactable Component Hold*. After you select t
     <img width="45%" src="https://user-images.githubusercontent.com/37410226/219609842-32074a27-4015-4fe3-a753-7430d2d4868a.png">
 </p>
 
+### Set Transform
 Similarly to *Interactor Components* there is *Interaction* Category with Subcategories where all variables are displayed. *Interactable Components* are different to *Interactor Components*, because *Interactable Components* have transforms, while *Interactor Components* are just attached to the Actor. *Interactable Components*, on the other hand, can and should be positioned where they belong.
 
 To change the transform of the *Interactable Component* use the Gizmos. Once you move the *Interactable* a bit up, you can see that there is *Billboard*, which shows you where exactly the Component is. This *Billboard* is visible only in Editor.
