@@ -1,13 +1,22 @@
 # Table of contents
 1. [Download the Plugin](#download)
-    1. [Marketplace Download](#marketplace-download)
-    2. [GitHub Download](#github-download)
+    1. [Marketplace](#marketplace-download)
+    2. [GitHub](#github-download)
 2. [Instal the Plugin](#install)
-    1. [Marketplace Installation](#marketplace-install)
-    2. [GitHub Installation](#github-install)
+    1. [Marketplace](#marketplace-install)
+    2. [GitHub](#github-install)
         1. [Game Folder](#game-github-install)
         1. [Engine Folder](#engine-github-install)
-3. [Another paragraph](#paragraph2)
+3. [Enable the Plugin](#enable)
+    1. [Marketplace](#marketplace-enable)
+    2. [GitHub](#github-enable)
+4. [Open the Project](#open-project)
+5. [Before you Start](#before-start)
+    1. [Collision Channels](#collision-before-start)
+        1. [Config Files](#config-collision-before-start)
+        2. [Project Settings](#settings-collision-before-start)
+    2. [Interaction Defaults](#defaults-before-start)
+6. [Interactor Component](#interactor-component)
 
 ***
 # 1. Download the Plugin <a name="download"></a>
@@ -48,8 +57,8 @@ Installation to Engine Folder requires you to drop the plugin into: `...`/`Engin
 Engine is usually installed in: `C:`/`Users`/`{user}`/`UnrealEngine`/`{engine_version}`
 
 ***
-# 3. Enable the Plugin
-## Marketplace
+# 3. Enable the Plugin <a name="enable"></a>
+## Marketplace <a name="marketplace-enable"></a>
 If you are opening the project for the first time, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
 
 <p align="center" width="100%">
@@ -59,13 +68,13 @@ If you are opening the project for the first time, you need to enable the plugin
 
 It will ask you to restart your Editor.
 
-## GitHub
+## GitHub <a name="github-enable"></a>
 If you are using the GitHub release, the plugin should be installed by default. If not, you need to enable the plugin in `Edit`/`Plugins`/`Mountea Framework`
 
 It will ask you to restart your Editor.
 
 ***
-# 4. Open the Project
+# 4. Open the Project <a name="open-project"></a>
 If you are opening the project for the first time, you will be greeted by a `Welcome Screen`. This popup window shows:
 * If you open the project for the first time
 * If a new version is released
@@ -77,13 +86,13 @@ If you are opening the project for the first time, you will be greeted by a `Wel
 ![image](https://user-images.githubusercontent.com/37410226/219003501-a0f72d3a-4537-4bbc-bea6-272191a67b78.png)
 
 ***
-# 5. Before you Start
+# 5. Before you Start <a name="before-start">
 Before you start creating any super complex interactions, there are a few steps that must be done. In order to make everything work, you should set up default values and collision channels. So let's start with those annoying configurations before so we can focus on interactions later.
 
-### Collision Channels
+### Collision Channels <a name="collision-before-start">
 Actor Interaction Plugin can simply work out of the box with collision channels Engine contains by default, but it is much safer to use custom ones. Fear not, it might sound scary, but it is not at all! I have even prepared those collision channels for you!
 
-#### Config Files
+#### Config Files <a name="config-collision-before-start">
 Open the `{project_folder}`/`Config`/`DefaultEngine.ini` file (works fine in Notepad, but I recommend to use Visual Studio Code).
 
 Search for `[/Script/Engine.CollisionProfile]`. 
@@ -97,7 +106,7 @@ Once you find this part of the config file, all you have to do is to paste the f
 
 And you have done it! 
 
-##### Project Settings
+##### Project Settings <a name="settings-collision-before-start">
 If you want more user friendly approach, you can do it from the Engine interface. Go to `Edit`/`Project Settings`/`Collision`.
 ![image](https://user-images.githubusercontent.com/37410226/219046095-f72765af-06cd-4dd1-babd-d31173495ca6.png)
 
@@ -118,7 +127,7 @@ Object Channels are the following ones:
 Set *Default Response* to Ignore.
 ![image](https://user-images.githubusercontent.com/37410226/219010017-a2d8cf90-ced6-48a7-834b-ef1cb8ee7ae0.png)
 
-### Interaction Defaults
+### Interaction Defaults <a name="defaults-before-start">
 Interaction Defaults are a useful way to setup default values and have some safe backup if you accidentally break anything. Current implementation uses Defaults for all Components, in the future there are plans to add `Presets`, which will be then assignable to Components.
 
 Let's open `Edit`/`Project Settings`/`Actor Interaction Plugin` settings and focus on variables we can set up here. `Actor Interaction Plugin` is located at the very bottom of the list, under the `Mountea Framework` category.
@@ -149,7 +158,7 @@ Widget Blueprint Class which will be used as the Default one.
 Data Table reference which will be used as the default one.
 
 ***
-# 6. Interactor
+# 6. Interactor <a name="interactor-component">
 Once all the setup is done, we can finally start using the Interactions Components! And we should start with the Interactor Component, which is easier to set up and doesn't contain that many variables to fiddle with.
 
 `Interactor Component` provides the *active* part of the Interaction process, let's imagine it as the player's eyes. Those can be of course assigned to NPCs as well, as this system is not limited to player input, which allows *smart* NPC behaviours. There are two *master* components:
