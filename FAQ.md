@@ -15,13 +15,13 @@ First of all, we are sorry you have issues. Fortunately, we have a place just fo
 
 ***
 ### 5. I want to update your plugin because I found a bug/issue or I have created a new feature, is there any way?
-Sure! Take a look at our [Contribution](https://github.com/Mountea-Framework/MounteaDialogueSystem/blob/main/CONTRIBUTING.md) page which covers how this process works. We will be grateful if you do contribute, not just code, but updating textures, UI or other Unreal-specific stuff!
+Sure! Take a look at our [Contribution](https://github.com/Mountea-Framework/ActorInteractionPlugin/blob/main/CONTRIBUTING.md) page which covers how this process works. We will be grateful if you do contribute, not just code, but updating textures, UI or other Unreal-specific stuff!
 
 ***
 ### 6. Where can I get this plugin?
 There are two ways actually. The easiest way is to use Epic Games launcher/Marketplace page to get the latest published version. Link is [HERE](https://www.unrealengine.com/marketplace/en-US/product/actor-interaction-plugin). 
 
-If you feel experimental or you are using an older than Epic Games Launcher-supported Engine version, you can always download the relevant versions from Releases here on GitHub. Link is [HERE](https://github.com/Mountea-Framework/MounteaDialogueSystem/releases).
+If you feel experimental or you are using an older than Epic Games Launcher-supported Engine version, you can always download the relevant versions from Releases here on GitHub. Link is [HERE](https://github.com/Mountea-Framework/ActorInteractionPlugin/releases).
 
 ***
 ### 7. How do I enable/disable this plugin?
