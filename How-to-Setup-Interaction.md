@@ -1,4 +1,6 @@
-# Table of contents
+<details>
+<summary>Table of contents</summary>
+
 1. [Download the Plugin](#download)
     1. [Marketplace](#marketplace-download)
     2. [GitHub](#github-download)
@@ -31,6 +33,7 @@
     2. [Fix Highlights](#highlights-play-editor)
         1. [Highlights through Player Pawn](#player-highlights-play-editor)
     3. [Fix Input](#input-play-editor)
+</details>
 
 ***
 # 1. Download the Plugin <a name="download"></a>
